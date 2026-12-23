@@ -1,0 +1,1145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 -54 2400 188" role="img" aria-label="Poker tables with player B above and A below. Gold marks the winning cards. The pot is shown on each table.">
+  <defs>
+    <linearGradient id="chip" x1="0" y1="0" x2="100%" y2="0">
+      <stop stop-color="#BC381C" />
+      <stop offset=".4" stop-color="#ED6743" />
+      <stop offset="1" stop-color="#962619" />
+    </linearGradient>
+    <pattern id="backs" patternUnits="userSpaceOnUse" width="7" height="7">
+      <rect width="7" height="7" fill="#B34424" />
+      <path d="M0,0L7,7 M7,0L0,7" stroke="#FFB897" stroke-width="1" />
+    </pattern>
+  </defs>
+  <defs>
+    <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f67e39" />
+      <stop offset="0.5" stop-color="#ce4620" />
+      <stop offset="1" stop-color="#a4311d" />
+    </linearGradient>
+    <linearGradient id="lip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#641f15" />
+      <stop offset=".18" stop-color="#ab3c1b" />
+      <stop offset=".60" stop-color="#85301d" />
+      <stop offset="1" stop-color="#481c20" />
+    </linearGradient>
+    <radialGradient id="tableCloth" cx=".49" cy=".45" r=".7">
+      <stop stop-color="#277965" />
+      <stop offset=".78" stop-color="#0A514C" />
+      <stop offset="1" stop-color="#003A37" />
+    </radialGradient>
+    <radialGradient id="floor">
+      <stop stop-color="#726245" stop-opacity=".24" />
+      <stop offset="1" stop-color="#726245" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <g transform="translate(148 40) rotate(0) scale(1)">
+    <ellipse cx="0" cy="70" rx="118" ry="20" fill="url(#floor)" stroke="none" stroke-width="0" />
+    <rect x="-113" y="-60" width="226" height="136" fill="url(#lip)" rx="66" stroke="#612618" stroke-width="1.7" />
+    <rect x="-113" y="-69" width="226" height="136" fill="url(#rail)" rx="66" stroke="#862F16" stroke-width="1.7" />
+    <rect x="-110" y="-67" width="220" height="131" fill="none" rx="64" stroke="#FFB769" stroke-width="1.1" />
+    <rect x="-104" y="-61" width="208" height="120" fill="url(#tableCloth)" rx="60" stroke="#56231F" stroke-width="2.5" />
+    <rect x="-98" y="-56" width="196" height="110" fill="none" rx="56" stroke="#C2C491" stroke-width="0.95" />
+    <g data-card="back" data-winning="0">
+      <g transform="translate(-12 -57) rotate(-5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="back" data-winning="0">
+      <g transform="translate(12 -57) rotate(5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="8d" data-winning="0">
+      <g transform="translate(-66.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">8</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="2c" data-winning="0">
+      <g transform="translate(-33.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">2</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M-7 -4 A11 11 0 1 1 7 -4 A11 11 0 1 1 3 10 Q3 16 9 21 L-9 21 Q-3 16 -3 10 A11 11 0 1 1 -7 -4Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="8c" data-winning="0">
+      <g transform="translate(0.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">8</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M-7 -4 A11 11 0 1 1 7 -4 A11 11 0 1 1 3 10 Q3 16 9 21 L-9 21 Q-3 16 -3 10 A11 11 0 1 1 -7 -4Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="2s" data-winning="0">
+      <g transform="translate(33.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">2</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Td" data-winning="0">
+      <g transform="translate(66.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="25.000" letter-spacing="0" fill="#B23018" text-anchor="middle">10</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Kh" data-winning="0">
+      <g transform="translate(-17 54) rotate(-8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">K</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 22 C-5 14 -23 4 -22 -8 C-21 -23 -5 -24 0 -12 C5 -24 21 -23 22 -8 C23 4 5 14 0 22Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="3d" data-winning="0">
+      <g transform="translate(17 54) rotate(8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">3</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g transform="translate(56 44) rotate(0) scale(0.55)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-10" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-8.5 L-16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-6 L-6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-6 L6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-8.5 L16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-15" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-13.5 L-16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-11 L-6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-11 L6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-13.5 L16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-20" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-18.5 L-16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-16 L-6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-16 L6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-18.5 L16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-25" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-23.5 L-16,-20.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-21 L-6,-18" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-21 L6,-18" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-23.5 L16,-20.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-28" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-28" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <g transform="translate(74 46) rotate(0) scale(0.5)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-10" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-8.5 L-16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-6 L-6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-6 L6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-8.5 L16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-15" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-13.5 L-16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-11 L-6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-11 L6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-13.5 L16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-20" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-18.5 L-16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-16 L-6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-16 L6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-18.5 L16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-23" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-23" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <text x="-60" y="42" font-family="Inter" font-weight="700" font-size="19.000" letter-spacing="0" fill="#FFF0AC" text-anchor="middle">720</text>
+    <circle cx="-53" cy="-61" r="16.2" fill="#112B40" stroke="#FCFAF2" stroke-width="2.2" />
+    <text x="-53" y="-53" font-family="Inter" font-weight="700" font-size="22.000" letter-spacing="0" fill="#FCFAF2" text-anchor="middle">B</text>
+  </g>
+  <g transform="translate(388 40) rotate(0) scale(1)">
+    <ellipse cx="0" cy="70" rx="118" ry="20" fill="url(#floor)" stroke="none" stroke-width="0" />
+    <rect x="-113" y="-60" width="226" height="136" fill="url(#lip)" rx="66" stroke="#612618" stroke-width="1.7" />
+    <rect x="-113" y="-69" width="226" height="136" fill="url(#rail)" rx="66" stroke="#862F16" stroke-width="1.7" />
+    <rect x="-110" y="-67" width="220" height="131" fill="none" rx="64" stroke="#FFB769" stroke-width="1.1" />
+    <rect x="-104" y="-61" width="208" height="120" fill="url(#tableCloth)" rx="60" stroke="#56231F" stroke-width="2.5" />
+    <rect x="-98" y="-56" width="196" height="110" fill="none" rx="56" stroke="#C2C491" stroke-width="0.95" />
+    <g data-card="6h" data-winning="1">
+      <g transform="translate(-15 -59) rotate(-5) scale(0.7777777777777778)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFCE4A" rx="3" stroke="#FFEE97" stroke-width="2.3" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">6</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 22 C-5 14 -23 4 -22 -8 C-21 -23 -5 -24 0 -12 C5 -24 21 -23 22 -8 C23 4 5 14 0 22Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Tc" data-winning="1">
+      <g transform="translate(15 -59) rotate(5) scale(0.7777777777777778)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFCE4A" rx="3" stroke="#FFEE97" stroke-width="2.3" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="25.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">10</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M-7 -4 A11 11 0 1 1 7 -4 A11 11 0 1 1 3 10 Q3 16 9 21 L-9 21 Q-3 16 -3 10 A11 11 0 1 1 -7 -4Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="8d" data-winning="1">
+      <g transform="translate(-66.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFCE4A" rx="3" stroke="#FFEE97" stroke-width="2.3" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">8</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="2c" data-winning="0">
+      <g transform="translate(-33.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#C7D6CD" rx="3" stroke="#C2D1C7" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#425863" text-anchor="middle">2</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M-7 -4 A11 11 0 1 1 7 -4 A11 11 0 1 1 3 10 Q3 16 9 21 L-9 21 Q-3 16 -3 10 A11 11 0 1 1 -7 -4Z" fill="#425863" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="8c" data-winning="1">
+      <g transform="translate(0.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFCE4A" rx="3" stroke="#FFEE97" stroke-width="2.3" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">8</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M-7 -4 A11 11 0 1 1 7 -4 A11 11 0 1 1 3 10 Q3 16 9 21 L-9 21 Q-3 16 -3 10 A11 11 0 1 1 -7 -4Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="2s" data-winning="0">
+      <g transform="translate(33.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#C7D6CD" rx="3" stroke="#C2D1C7" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#425863" text-anchor="middle">2</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#425863" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Td" data-winning="1">
+      <g transform="translate(66.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFCE4A" rx="3" stroke="#FFEE97" stroke-width="2.3" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="25.000" letter-spacing="0" fill="#B23018" text-anchor="middle">10</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Kh" data-winning="0">
+      <g transform="translate(-17 54) rotate(-8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#C7D6CD" rx="3" stroke="#C2D1C7" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#835244" text-anchor="middle">K</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 22 C-5 14 -23 4 -22 -8 C-21 -23 -5 -24 0 -12 C5 -24 21 -23 22 -8 C23 4 5 14 0 22Z" fill="#835244" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="3d" data-winning="0">
+      <g transform="translate(17 54) rotate(8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#C7D6CD" rx="3" stroke="#C2D1C7" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#835244" text-anchor="middle">3</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#835244" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g transform="translate(56 44) rotate(0) scale(0.55)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-10" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-8.5 L-16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-6 L-6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-6 L6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-8.5 L16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-15" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-13.5 L-16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-11 L-6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-11 L6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-13.5 L16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-20" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-18.5 L-16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-16 L-6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-16 L6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-18.5 L16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-25" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-23.5 L-16,-20.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-21 L-6,-18" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-21 L6,-18" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-23.5 L16,-20.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-28" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-28" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <g transform="translate(74 46) rotate(0) scale(0.5)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-10" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-8.5 L-16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-6 L-6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-6 L6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-8.5 L16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-15" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-13.5 L-16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-11 L-6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-11 L6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-13.5 L16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-20" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-18.5 L-16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-16 L-6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-16 L6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-18.5 L16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-23" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-23" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <g transform="translate(57 56) rotate(0) scale(0.55)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-3" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-3" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <text x="-60" y="42" font-family="Inter" font-weight="700" font-size="19.000" letter-spacing="0" fill="#FFF0AC" text-anchor="middle">840</text>
+    <circle cx="-54" cy="66" r="16.2" fill="#112B40" stroke="#FCFAF2" stroke-width="2.2" />
+    <text x="-54" y="74" font-family="Inter" font-weight="700" font-size="22.000" letter-spacing="0" fill="#FCFAF2" text-anchor="middle">A</text>
+  </g>
+  <g transform="translate(628 40) rotate(0) scale(1)">
+    <ellipse cx="0" cy="70" rx="118" ry="20" fill="url(#floor)" stroke="none" stroke-width="0" />
+    <rect x="-113" y="-60" width="226" height="136" fill="url(#lip)" rx="66" stroke="#612618" stroke-width="1.7" />
+    <rect x="-113" y="-69" width="226" height="136" fill="url(#rail)" rx="66" stroke="#862F16" stroke-width="1.7" />
+    <rect x="-110" y="-67" width="220" height="131" fill="none" rx="64" stroke="#FFB769" stroke-width="1.1" />
+    <rect x="-104" y="-61" width="208" height="120" fill="url(#tableCloth)" rx="60" stroke="#56231F" stroke-width="2.5" />
+    <rect x="-98" y="-56" width="196" height="110" fill="none" rx="56" stroke="#C2C491" stroke-width="0.95" />
+    <g data-card="back" data-winning="0">
+      <g transform="translate(-12 -57) rotate(-5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="back" data-winning="0">
+      <g transform="translate(12 -57) rotate(5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="Ks" data-winning="0">
+      <g transform="translate(-17 54) rotate(-8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">K</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="9s" data-winning="0">
+      <g transform="translate(17 54) rotate(8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">9</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g transform="translate(56 44) rotate(0) scale(0.55)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-10" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-8.5 L-16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-6 L-6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-6 L6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-8.5 L16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-13" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-13" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <text x="-60" y="42" font-family="Inter" font-weight="700" font-size="19.000" letter-spacing="0" fill="#FFF0AC" text-anchor="middle">60</text>
+    <circle cx="-53" cy="-61" r="16.2" fill="#112B40" stroke="#FCFAF2" stroke-width="2.2" />
+    <text x="-53" y="-53" font-family="Inter" font-weight="700" font-size="22.000" letter-spacing="0" fill="#FCFAF2" text-anchor="middle">B</text>
+  </g>
+  <g transform="translate(868 40) rotate(0) scale(1)">
+    <ellipse cx="0" cy="70" rx="118" ry="20" fill="url(#floor)" stroke="none" stroke-width="0" />
+    <rect x="-113" y="-60" width="226" height="136" fill="url(#lip)" rx="66" stroke="#612618" stroke-width="1.7" />
+    <rect x="-113" y="-69" width="226" height="136" fill="url(#rail)" rx="66" stroke="#862F16" stroke-width="1.7" />
+    <rect x="-110" y="-67" width="220" height="131" fill="none" rx="64" stroke="#FFB769" stroke-width="1.1" />
+    <rect x="-104" y="-61" width="208" height="120" fill="url(#tableCloth)" rx="60" stroke="#56231F" stroke-width="2.5" />
+    <rect x="-98" y="-56" width="196" height="110" fill="none" rx="56" stroke="#C2C491" stroke-width="0.95" />
+    <g data-card="back" data-winning="0">
+      <g transform="translate(-12 -57) rotate(-5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="back" data-winning="0">
+      <g transform="translate(12 -57) rotate(5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="Ks" data-winning="0">
+      <g transform="translate(-17 54) rotate(-8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">K</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="9s" data-winning="0">
+      <g transform="translate(17 54) rotate(8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">9</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g transform="translate(56 44) rotate(0) scale(0.55)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-10" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-8.5 L-16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-6 L-6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-6 L6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-8.5 L16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-15" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-13.5 L-16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-11 L-6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-11 L6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-13.5 L16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-18" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-18" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <text x="-60" y="42" font-family="Inter" font-weight="700" font-size="19.000" letter-spacing="0" fill="#FFF0AC" text-anchor="middle">100</text>
+    <circle cx="-54" cy="66" r="16.2" fill="#112B40" stroke="#FCFAF2" stroke-width="2.2" />
+    <text x="-54" y="74" font-family="Inter" font-weight="700" font-size="22.000" letter-spacing="0" fill="#FCFAF2" text-anchor="middle">A</text>
+  </g>
+  <g transform="translate(1108 40) rotate(0) scale(1)">
+    <ellipse cx="0" cy="70" rx="118" ry="20" fill="url(#floor)" stroke="none" stroke-width="0" />
+    <rect x="-113" y="-60" width="226" height="136" fill="url(#lip)" rx="66" stroke="#612618" stroke-width="1.7" />
+    <rect x="-113" y="-69" width="226" height="136" fill="url(#rail)" rx="66" stroke="#862F16" stroke-width="1.7" />
+    <rect x="-110" y="-67" width="220" height="131" fill="none" rx="64" stroke="#FFB769" stroke-width="1.1" />
+    <rect x="-104" y="-61" width="208" height="120" fill="url(#tableCloth)" rx="60" stroke="#56231F" stroke-width="2.5" />
+    <rect x="-98" y="-56" width="196" height="110" fill="none" rx="56" stroke="#C2C491" stroke-width="0.95" />
+    <g data-card="back" data-winning="0">
+      <g transform="translate(-12 -57) rotate(-5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="back" data-winning="0">
+      <g transform="translate(12 -57) rotate(5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="Qd" data-winning="0">
+      <g transform="translate(-33.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">Q</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Kh" data-winning="0">
+      <g transform="translate(0.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">K</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 22 C-5 14 -23 4 -22 -8 C-21 -23 -5 -24 0 -12 C5 -24 21 -23 22 -8 C23 4 5 14 0 22Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Qs" data-winning="0">
+      <g transform="translate(33.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">Q</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Ks" data-winning="0">
+      <g transform="translate(-17 54) rotate(-8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">K</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="9s" data-winning="0">
+      <g transform="translate(17 54) rotate(8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">9</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g transform="translate(56 44) rotate(0) scale(0.55)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-10" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-8.5 L-16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-6 L-6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-6 L6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-8.5 L16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-15" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-13.5 L-16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-11 L-6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-11 L6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-13.5 L16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-18" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-18" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <text x="-60" y="42" font-family="Inter" font-weight="700" font-size="19.000" letter-spacing="0" fill="#FFF0AC" text-anchor="middle">120</text>
+    <circle cx="-53" cy="-61" r="16.2" fill="#112B40" stroke="#FCFAF2" stroke-width="2.2" />
+    <text x="-53" y="-53" font-family="Inter" font-weight="700" font-size="22.000" letter-spacing="0" fill="#FCFAF2" text-anchor="middle">B</text>
+  </g>
+  <g transform="translate(1348 40) rotate(0) scale(1)">
+    <ellipse cx="0" cy="70" rx="118" ry="20" fill="url(#floor)" stroke="none" stroke-width="0" />
+    <rect x="-113" y="-60" width="226" height="136" fill="url(#lip)" rx="66" stroke="#612618" stroke-width="1.7" />
+    <rect x="-113" y="-69" width="226" height="136" fill="url(#rail)" rx="66" stroke="#862F16" stroke-width="1.7" />
+    <rect x="-110" y="-67" width="220" height="131" fill="none" rx="64" stroke="#FFB769" stroke-width="1.1" />
+    <rect x="-104" y="-61" width="208" height="120" fill="url(#tableCloth)" rx="60" stroke="#56231F" stroke-width="2.5" />
+    <rect x="-98" y="-56" width="196" height="110" fill="none" rx="56" stroke="#C2C491" stroke-width="0.95" />
+    <g data-card="back" data-winning="0">
+      <g transform="translate(-12 -57) rotate(-5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="back" data-winning="0">
+      <g transform="translate(12 -57) rotate(5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="Qd" data-winning="0">
+      <g transform="translate(-33.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">Q</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Kh" data-winning="0">
+      <g transform="translate(0.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">K</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 22 C-5 14 -23 4 -22 -8 C-21 -23 -5 -24 0 -12 C5 -24 21 -23 22 -8 C23 4 5 14 0 22Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Qs" data-winning="0">
+      <g transform="translate(33.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">Q</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Ks" data-winning="0">
+      <g transform="translate(-17 54) rotate(-8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">K</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="9s" data-winning="0">
+      <g transform="translate(17 54) rotate(8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">9</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g transform="translate(56 44) rotate(0) scale(0.55)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-10" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-8.5 L-16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-6 L-6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-6 L6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-8.5 L16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-15" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-13.5 L-16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-11 L-6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-11 L6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-13.5 L16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-20" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-18.5 L-16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-16 L-6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-16 L6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-18.5 L16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-25" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-23.5 L-16,-20.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-21 L-6,-18" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-21 L6,-18" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-23.5 L16,-20.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-28" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-28" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <g transform="translate(74 46) rotate(0) scale(0.5)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-10" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-8.5 L-16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-6 L-6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-6 L6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-8.5 L16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-15" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-13.5 L-16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-11 L-6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-11 L6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-13.5 L16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-20" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-18.5 L-16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-16 L-6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-16 L6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-18.5 L16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-23" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-23" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <g transform="translate(57 56) rotate(0) scale(0.55)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-3" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-3" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <text x="-60" y="42" font-family="Inter" font-weight="700" font-size="19.000" letter-spacing="0" fill="#FFF0AC" text-anchor="middle">848</text>
+    <circle cx="-54" cy="66" r="16.2" fill="#112B40" stroke="#FCFAF2" stroke-width="2.2" />
+    <text x="-54" y="74" font-family="Inter" font-weight="700" font-size="22.000" letter-spacing="0" fill="#FCFAF2" text-anchor="middle">A</text>
+  </g>
+  <g transform="translate(1588 40) rotate(0) scale(1)">
+    <ellipse cx="0" cy="70" rx="118" ry="20" fill="url(#floor)" stroke="none" stroke-width="0" />
+    <rect x="-113" y="-60" width="226" height="136" fill="url(#lip)" rx="66" stroke="#612618" stroke-width="1.7" />
+    <rect x="-113" y="-69" width="226" height="136" fill="url(#rail)" rx="66" stroke="#862F16" stroke-width="1.7" />
+    <rect x="-110" y="-67" width="220" height="131" fill="none" rx="64" stroke="#FFB769" stroke-width="1.1" />
+    <rect x="-104" y="-61" width="208" height="120" fill="url(#tableCloth)" rx="60" stroke="#56231F" stroke-width="2.5" />
+    <rect x="-98" y="-56" width="196" height="110" fill="none" rx="56" stroke="#C2C491" stroke-width="0.95" />
+    <g data-card="Qh" data-winning="0">
+      <g transform="translate(-15 -59) rotate(-5) scale(0.7777777777777778)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#C7D6CD" rx="3" stroke="#C2D1C7" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#835244" text-anchor="middle">Q</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 22 C-5 14 -23 4 -22 -8 C-21 -23 -5 -24 0 -12 C5 -24 21 -23 22 -8 C23 4 5 14 0 22Z" fill="#835244" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="8s" data-winning="0">
+      <g transform="translate(15 -59) rotate(5) scale(0.7777777777777778)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#C7D6CD" rx="3" stroke="#C2D1C7" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#425863" text-anchor="middle">8</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#425863" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Qd" data-winning="1">
+      <g transform="translate(-66.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFCE4A" rx="3" stroke="#FFEE97" stroke-width="2.3" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">Q</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Kh" data-winning="0">
+      <g transform="translate(-33.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#C7D6CD" rx="3" stroke="#C2D1C7" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#835244" text-anchor="middle">K</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 22 C-5 14 -23 4 -22 -8 C-21 -23 -5 -24 0 -12 C5 -24 21 -23 22 -8 C23 4 5 14 0 22Z" fill="#835244" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Qs" data-winning="0">
+      <g transform="translate(0.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#C7D6CD" rx="3" stroke="#C2D1C7" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#425863" text-anchor="middle">Q</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#425863" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Jd" data-winning="1">
+      <g transform="translate(33.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFCE4A" rx="3" stroke="#FFEE97" stroke-width="2.3" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">J</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Ts" data-winning="1">
+      <g transform="translate(66.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFCE4A" rx="3" stroke="#FFEE97" stroke-width="2.3" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="25.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">10</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Ks" data-winning="1">
+      <g transform="translate(-17 54) rotate(-8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFCE4A" rx="3" stroke="#FFEE97" stroke-width="2.3" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">K</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="9s" data-winning="1">
+      <g transform="translate(17 54) rotate(8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFCE4A" rx="3" stroke="#FFEE97" stroke-width="2.3" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">9</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g transform="translate(56 44) rotate(0) scale(0.55)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-10" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-8.5 L-16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-6 L-6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-6 L6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-8.5 L16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-15" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-13.5 L-16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-11 L-6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-11 L6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-13.5 L16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-20" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-18.5 L-16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-16 L-6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-16 L6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-18.5 L16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-25" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-23.5 L-16,-20.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-21 L-6,-18" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-21 L6,-18" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-23.5 L16,-20.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-28" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-28" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <g transform="translate(74 46) rotate(0) scale(0.5)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-10" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-8.5 L-16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-6 L-6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-6 L6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-8.5 L16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-15" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-13.5 L-16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-11 L-6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-11 L6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-13.5 L16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-20" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-18.5 L-16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-16 L-6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-16 L6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-18.5 L16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-23" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-23" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <g transform="translate(57 56) rotate(0) scale(0.55)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-10" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-8.5 L-16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-6 L-6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-6 L6,-3" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-8.5 L16,-5.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-15" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-13.5 L-16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-11 L-6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-11 L6,-8" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-13.5 L16,-10.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-20" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-18.5 L-16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-16 L-6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-16 L6,-13" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-18.5 L16,-15.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-23" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-23" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <text x="-60" y="42" font-family="Inter" font-weight="700" font-size="19.000" letter-spacing="0" fill="#FFF0AC" text-anchor="middle">1576</text>
+    <circle cx="-53" cy="-61" r="16.2" fill="#112B40" stroke="#FCFAF2" stroke-width="2.2" />
+    <text x="-53" y="-53" font-family="Inter" font-weight="700" font-size="22.000" letter-spacing="0" fill="#FCFAF2" text-anchor="middle">B</text>
+  </g>
+  <g transform="translate(1828 40) rotate(0) scale(1)">
+    <ellipse cx="0" cy="70" rx="118" ry="20" fill="url(#floor)" stroke="none" stroke-width="0" />
+    <rect x="-113" y="-60" width="226" height="136" fill="url(#lip)" rx="66" stroke="#612618" stroke-width="1.7" />
+    <rect x="-113" y="-69" width="226" height="136" fill="url(#rail)" rx="66" stroke="#862F16" stroke-width="1.7" />
+    <rect x="-110" y="-67" width="220" height="131" fill="none" rx="64" stroke="#FFB769" stroke-width="1.1" />
+    <rect x="-104" y="-61" width="208" height="120" fill="url(#tableCloth)" rx="60" stroke="#56231F" stroke-width="2.5" />
+    <rect x="-98" y="-56" width="196" height="110" fill="none" rx="56" stroke="#C2C491" stroke-width="0.95" />
+    <g data-card="back" data-winning="0">
+      <g transform="translate(-12 -57) rotate(-5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="back" data-winning="0">
+      <g transform="translate(12 -57) rotate(5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="9d" data-winning="0">
+      <g transform="translate(-17 54) rotate(-8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">9</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="3d" data-winning="0">
+      <g transform="translate(17 54) rotate(8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">3</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g transform="translate(56 44) rotate(0) scale(0.55)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-8" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-8" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <text x="-60" y="42" font-family="Inter" font-weight="700" font-size="19.000" letter-spacing="0" fill="#FFF0AC" text-anchor="middle">40</text>
+    <circle cx="-54" cy="66" r="16.2" fill="#112B40" stroke="#FCFAF2" stroke-width="2.2" />
+    <text x="-54" y="74" font-family="Inter" font-weight="700" font-size="22.000" letter-spacing="0" fill="#FCFAF2" text-anchor="middle">A</text>
+  </g>
+  <g transform="translate(2068 40) rotate(0) scale(1)">
+    <ellipse cx="0" cy="70" rx="118" ry="20" fill="url(#floor)" stroke="none" stroke-width="0" />
+    <rect x="-113" y="-60" width="226" height="136" fill="url(#lip)" rx="66" stroke="#612618" stroke-width="1.7" />
+    <rect x="-113" y="-69" width="226" height="136" fill="url(#rail)" rx="66" stroke="#862F16" stroke-width="1.7" />
+    <rect x="-110" y="-67" width="220" height="131" fill="none" rx="64" stroke="#FFB769" stroke-width="1.1" />
+    <rect x="-104" y="-61" width="208" height="120" fill="url(#tableCloth)" rx="60" stroke="#56231F" stroke-width="2.5" />
+    <rect x="-98" y="-56" width="196" height="110" fill="none" rx="56" stroke="#C2C491" stroke-width="0.95" />
+    <g data-card="back" data-winning="0">
+      <g transform="translate(-12 -57) rotate(-5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="back" data-winning="0">
+      <g transform="translate(12 -57) rotate(5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="9d" data-winning="0">
+      <g transform="translate(-17 54) rotate(-8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">9</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="3d" data-winning="0">
+      <g transform="translate(17 54) rotate(8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">3</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g transform="translate(56 44) rotate(0) scale(0.55)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-8" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-8" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <text x="-60" y="42" font-family="Inter" font-weight="700" font-size="19.000" letter-spacing="0" fill="#FFF0AC" text-anchor="middle">40</text>
+    <circle cx="-53" cy="-61" r="16.2" fill="#112B40" stroke="#FCFAF2" stroke-width="2.2" />
+    <text x="-53" y="-53" font-family="Inter" font-weight="700" font-size="22.000" letter-spacing="0" fill="#FCFAF2" text-anchor="middle">B</text>
+  </g>
+  <g transform="translate(2308 40) rotate(0) scale(1)">
+    <ellipse cx="0" cy="70" rx="118" ry="20" fill="url(#floor)" stroke="none" stroke-width="0" />
+    <rect x="-113" y="-60" width="226" height="136" fill="url(#lip)" rx="66" stroke="#612618" stroke-width="1.7" />
+    <rect x="-113" y="-69" width="226" height="136" fill="url(#rail)" rx="66" stroke="#862F16" stroke-width="1.7" />
+    <rect x="-110" y="-67" width="220" height="131" fill="none" rx="64" stroke="#FFB769" stroke-width="1.1" />
+    <rect x="-104" y="-61" width="208" height="120" fill="url(#tableCloth)" rx="60" stroke="#56231F" stroke-width="2.5" />
+    <rect x="-98" y="-56" width="196" height="110" fill="none" rx="56" stroke="#C2C491" stroke-width="0.95" />
+    <g data-card="back" data-winning="0">
+      <g transform="translate(-12 -57) rotate(-5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="back" data-winning="0">
+      <g transform="translate(12 -57) rotate(5) scale(0.6388888888888888)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <rect x="-15" y="-23" width="30" height="48" fill="url(#backs)" rx="2" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g data-card="4s" data-winning="0">
+      <g transform="translate(-33.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">4</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="Js" data-winning="0">
+      <g transform="translate(0.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#0F2538" text-anchor="middle">J</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 C-7 -13 -22 -7 -21 5 C-21 15 -10 17 -3 10 Q-3 17 -9 22 H9 Q3 17 3 10 C10 17 21 15 21 5 C22 -7 7 -13 0 -24Z" fill="#0F2538" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="8h" data-winning="0">
+      <g transform="translate(33.0 -7) rotate(0) scale(0.8333333333333334)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">8</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 22 C-5 14 -23 4 -22 -8 C-21 -23 -5 -24 0 -12 C5 -24 21 -23 22 -8 C23 4 5 14 0 22Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="9d" data-winning="0">
+      <g transform="translate(-17 54) rotate(-8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">9</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g data-card="3d" data-winning="0">
+      <g transform="translate(17 54) rotate(8) scale(1.0)">
+        <rect x="-17" y="-21" width="36" height="53" fill="#093D36" rx="3" stroke="none" stroke-width="1" />
+        <rect x="-18" y="-26" width="36" height="54" fill="#FFFDF4" rx="3" stroke="#E4D5B9" stroke-width="0.8" />
+        <text x="0" y="-3" font-family="STIX Two Text" font-weight="700" font-size="28.000" letter-spacing="0" fill="#B23018" text-anchor="middle">3</text>
+        <g transform="translate(0 13.5) rotate(0) scale(0.5)">
+          <path d="M0 -24 L18 0 L0 24 L-18 0 Z" fill="#B23018" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+        </g>
+      </g>
+    </g>
+    <g transform="translate(56 44) rotate(0) scale(0.55)">
+      <ellipse cx="0" cy="0" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,1.5 L-16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,4 L-6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,4 L6,7" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,1.5 L16,4.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-5" rx="20" ry="7.7" fill="url(#chip)" stroke="#762513" stroke-width="1.05" />
+      <path d="M-16,-3.5 L-16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M-6,-1 L-6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M6,-1 L6,2" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <path d="M16,-3.5 L16,-0.5" fill="none" stroke="#FFDD9A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+      <ellipse cx="0" cy="-8" rx="20" ry="7.6" fill="#EC552F" stroke="#FFE5AF" stroke-width="1" />
+      <ellipse cx="0" cy="-8" rx="13" ry="4.6" fill="none" stroke="#FFE5AF" stroke-width="1" />
+    </g>
+    <text x="-60" y="42" font-family="Inter" font-weight="700" font-size="19.000" letter-spacing="0" fill="#FFF0AC" text-anchor="middle">40</text>
+    <circle cx="-53" cy="-61" r="16.2" fill="#112B40" stroke="#FCFAF2" stroke-width="2.2" />
+    <text x="-53" y="-53" font-family="Inter" font-weight="700" font-size="22.000" letter-spacing="0" fill="#FCFAF2" text-anchor="middle">B</text>
+  </g>
+</svg>

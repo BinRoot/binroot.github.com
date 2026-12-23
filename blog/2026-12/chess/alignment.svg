@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 201 2400 466" role="img" aria-label="Changes in White’s expected score and player A’s estimated chip share, normalized by each game’s typical step. Both lines rise sharply between columns six and seven.">
+  <g id="paths">
+    <rect x="34" y="201" width="2388" height="466" fill="#CED7D9" rx="8" stroke="none" stroke-width="1" />
+    <defs>
+      <clipPath id="alignment-above">
+        <rect width="2456" height="427" />
+      </clipPath>
+    </defs>
+    <path d="M148,447.07434 L388,627.74333 L628,602.21191 L868,635.14938 L1108,434.79586 L1348,624.23519 L1588,269.13388 L1828,315.32435 L2068,250.61873 L2308,273.81140 L2308,427 L148,427 Z" fill="#1F2D36" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M148,447.07434 L388,627.74333 L628,602.21191 L868,635.14938 L1108,434.79586 L1348,624.23519 L1588,269.13388 L1828,315.32435 L2068,250.61873 L2308,273.81140 L2308,427 L148,427 Z" fill="#FFFFFF" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" clip-path="url(#alignment-above)" />
+    <path d="M148,201 L148,667" fill="none" stroke="#79939F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M388,201 L388,667" fill="none" stroke="#79939F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M628,201 L628,667" fill="none" stroke="#79939F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M868,201 L868,667" fill="none" stroke="#79939F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M1108,201 L1108,667" fill="none" stroke="#79939F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M1348,201 L1348,667" fill="none" stroke="#79939F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M1588,201 L1588,667" fill="none" stroke="#79939F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M1828,201 L1828,667" fill="none" stroke="#79939F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M2068,201 L2068,667" fill="none" stroke="#79939F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M2308,201 L2308,667" fill="none" stroke="#79939F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M120,427 L2422,427" fill="none" stroke="#526771" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <text x="83" y="307" font-family="Inter" font-weight="500" font-size="29.000" letter-spacing="0" fill="#394F5D" text-anchor="middle">+2</text>
+    <text x="83" y="437" font-family="Inter" font-weight="500" font-size="29.000" letter-spacing="0" fill="#394F5D" text-anchor="middle">0</text>
+    <text x="83" y="567" font-family="Inter" font-weight="500" font-size="29.000" letter-spacing="0" fill="#394F5D" text-anchor="middle">−2</text>
+    <path d="M148,447.07434 L388,627.74333 L628,602.21191 L868,635.14938 L1108,434.79586 L1348,624.23519 L1588,269.13388 L1828,315.32435 L2068,250.61873 L2308,273.81140" fill="none" stroke="#FCFAF2" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M148,447.07434 L388,627.74333 L628,602.21191 L868,635.14938 L1108,434.79586 L1348,624.23519 L1588,269.13388 L1828,315.32435 L2068,250.61873 L2308,273.81140" fill="none" stroke="#006099" stroke-width="7.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" id="chess-line" />
+    <path d="M148,530.51881 L388,624.01067 L628,620.51647 L868,622.30970 L1108,568.48543 L1348,592.29480 L1588,257.71492 L1828,260.89699 L2068,260.89699 L2308,259.04983" fill="none" stroke="#FCFAF2" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M148,530.51881 L388,624.01067 L628,620.51647 L868,622.30970 L1108,568.48543 L1348,592.29480 L1588,257.71492 L1828,260.89699 L2068,260.89699 L2308,259.04983" fill="none" stroke="#C4590A" stroke-width="7.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" id="poker-line" />
+    <path d="M134,530.5188055038452l14,-14l14,14l-14,14Z" fill="#C4590A" stroke="#FCFAF2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <circle cx="148" cy="447.0743408501148" r="10.6" fill="#006099" stroke="#FCFAF2" stroke-width="3" />
+    <path d="M370,624.010669708252l18,-18l18,18l-18,18Z" fill="#C4590A" stroke="#FCFAF2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <circle cx="388" cy="627.7433271408081" r="8.8" fill="#006099" stroke="#FCFAF2" stroke-width="3" />
+    <path d="M610,620.5164678096771l18,-18l18,18l-18,18Z" fill="#C4590A" stroke="#FCFAF2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <circle cx="628" cy="602.2119100093842" r="8.8" fill="#006099" stroke="#FCFAF2" stroke-width="3" />
+    <path d="M850,622.3096961975098l18,-18l18,18l-18,18Z" fill="#C4590A" stroke="#FCFAF2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <circle cx="868" cy="635.1493806838989" r="8.8" fill="#006099" stroke="#FCFAF2" stroke-width="3" />
+    <path d="M1094,568.4854300022125l14,-14l14,14l-14,14Z" fill="#C4590A" stroke="#FCFAF2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <circle cx="1108" cy="434.79586158692837" r="10.6" fill="#006099" stroke="#FCFAF2" stroke-width="3" />
+    <path d="M1334,592.2947974205017l14,-14l14,14l-14,14Z" fill="#C4590A" stroke="#FCFAF2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <circle cx="1348" cy="624.2351932525635" r="10.6" fill="#006099" stroke="#FCFAF2" stroke-width="3" />
+    <path d="M1570,257.71491956710815l18,-18l18,18l-18,18Z" fill="#C4590A" stroke="#FCFAF2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <circle cx="1588" cy="269.13388204574585" r="8.8" fill="#006099" stroke="#FCFAF2" stroke-width="3" />
+    <path d="M1814,260.8969922065735l14,-14l14,14l-14,14Z" fill="#C4590A" stroke="#FCFAF2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <circle cx="1828" cy="315.3243477344513" r="10.6" fill="#006099" stroke="#FCFAF2" stroke-width="3" />
+    <path d="M2050,260.8969922065735l18,-18l18,18l-18,18Z" fill="#C4590A" stroke="#FCFAF2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <circle cx="2068" cy="250.61873269081116" r="8.8" fill="#006099" stroke="#FCFAF2" stroke-width="3" />
+    <path d="M2290,259.04983353614807l18,-18l18,18l-18,18Z" fill="#C4590A" stroke="#FCFAF2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <circle cx="2308" cy="273.81140422821045" r="8.8" fill="#006099" stroke="#FCFAF2" stroke-width="3" />
+    <path d="M188,259 L252,259" fill="none" stroke="#006099" stroke-width="7.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <circle cx="220" cy="259" r="10.6" fill="#006099" stroke="#FCFAF2" stroke-width="3" />
+    <text x="267" y="270" font-family="Inter" font-weight="600" font-size="32.000" letter-spacing="0" fill="#112B40" text-anchor="start">Chess</text>
+    <path d="M428,259 L492,259" fill="none" stroke="#C4590A" stroke-width="7.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <path d="M446,259l14,-14l14,14l-14,14Z" fill="#C4590A" stroke="#FCFAF2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+    <text x="507" y="270" font-family="Inter" font-weight="600" font-size="32.000" letter-spacing="0" fill="#112B40" text-anchor="start">Poker</text>
+  </g>
+</svg>

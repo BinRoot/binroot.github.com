@@ -1,0 +1,166 @@
+/* Keep Pandoc's prose width. The figures can use more of the screen. */
+.chess-figure {
+  --paper: #fcfaf2;
+  --width: min(46rem, 100vw - 1.5rem);
+  box-sizing: border-box;
+  width: var(--width);
+  margin: 0 0 2rem calc((100% - var(--width)) / 2);
+  padding: clamp(.5rem, 2vw, 1.25rem);
+  background: var(--paper);
+  color: #162e3c;
+  font: 500 clamp(.8125rem, 2.2vw, 1rem)/1.3 system-ui, sans-serif;
+  text-align: center;
+  hyphens: none;
+}
+.chess-figure svg, .chess-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.chess-figure text[font-family="Inter"] { font-family: Inter, system-ui, sans-serif; }
+.chess-board {
+  display: block;
+  border: 2px solid #17475c;
+  border-radius: 2px;
+}
+.chess-board:hover, .chess-board:focus-visible, .chess-alignment:focus-visible {
+  outline: 3px solid #c4590a;
+  outline-offset: 2px;
+}
+
+.chess-positions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5em max(.65rem, 2%);
+  margin-top: 1.25em;
+}
+.chess-positions figure { margin: 0; }
+.chess-positions figcaption {
+  margin-top: .55em;
+  text-align: left;
+  text-wrap: pretty;
+}
+/* The first and last points sit 73 and 13 units inside the SVG's 1134-unit width. */
+.chess-axis {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 0;
+  justify-content: space-between;
+  justify-items: center;
+  margin: .4em calc(100% * 13 / 1134) 0 calc(100% * 73 / 1134);
+}
+.chess-grid b {
+  display: inline-grid;
+  place-items: center;
+  width: 1.3em;
+  height: 1.3em;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: .85em;
+  font-weight: 600;
+  line-height: 1;
+  vertical-align: .05em;
+}
+
+/* Scroll the ten columns as one unit so the chart stays aligned on phones. */
+.chess-alignment {
+  --width: min(90rem, 100vw - 1.5rem);
+  overflow-x: auto;
+  scroll-padding-inline: 1em;
+  font-size: clamp(.8125rem, 1.05vw, .9375rem);
+  font-weight: 600;
+  color: #112b40;
+}
+.chess-timeline { min-width: 90em; }
+@media (max-width: 600px) {
+  .chess-alignment { font-size: .9375rem; }
+}
+.chess-row, .poker-actions, .poker-hands {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+}
+.chess-row { margin-top: 1em; }
+.chess-row a { margin-inline: 2.5%; }
+.poker-actions { margin: .5em 0 1em; }
+.poker-strip { position: relative; }
+.poker-hands {
+  grid-template-columns: 2fr 5fr 3fr;
+  margin-bottom: .75em;
+}
+.poker-hands div {
+  display: flex;
+  align-items: center;
+  gap: .6em;
+  padding: 0 .7em;
+}
+.poker-hands div::before {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #b3b5a5;
+  order: 1;
+}
+.poker-hands span { color: #13634e; order: 2; }
+/* The flop is dealt between the ninth and tenth decisions. */
+.poker-hands div:last-child span {
+  position: absolute;
+  left: 90%;
+  transform: translateX(-50%);
+  background: var(--paper);
+  padding-inline: .5em;
+}
+.poker-strip::after {
+  content: "";
+  position: absolute;
+  left: 90%;
+  top: 1.6em;
+  bottom: 0;
+  border-left: 1px solid #86a49a;
+  pointer-events: none;
+}
+
+.chess-mosaic {
+  --width: min(70rem, 100vw - 1.5rem);
+  padding: 0;
+}
+
+.chess-transformer, .chess-duel {
+  --width: min(48rem, 100vw - 1rem);
+  padding: 0;
+}
+
+.crossplay {
+  --width: min(84rem, 100vw - 1.5rem);
+  width: var(--width);
+  margin: 1.75rem 0 1rem calc((100% - var(--width)) / 2);
+  text-align: center;
+  font: 500 .95rem/1.5 system-ui, sans-serif;
+  hyphens: none;
+}
+.crossplay .crossplay-start {
+  display: inline-block;
+  padding: .8rem 1.6rem;
+  border-radius: .55rem;
+  background: #145942;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 650;
+}
+.crossplay .crossplay-start:hover { background: #0b4531; }
+.crossplay a:focus-visible { outline: 3px solid #c4590a; outline-offset: 3px; }
+.crossplay small {
+  display: block;
+  margin: .75rem auto;
+  color: #52605a;
+  text-wrap: balance;
+}
+.crossplay iframe {
+  display: block;
+  width: 100%;
+  min-height: clamp(43rem, 94svh, 55rem);
+  margin: 0 auto 1rem;
+  border: 0;
+  border-radius: .75rem;
+  background: #f7f6ef;
+  scroll-margin-top: .5rem;
+}

@@ -1,0 +1,33 @@
+---
+title: ""
+author: Nishant Shukla
+date: 2026-12-26
+---
+
+If you've ever asked a computer to analyze a chess match, then this utility time series might be familiar to you.
+
+![](chess-grid-commentary.webp){.chess-grid}
+
+Likewise, a poker engine can also compute the utility of the table over time. And below, let's take a look at a poker game and a chess match that basically follow the same trends in utility over time.
+
+![](chess-poker.webp){.chess-alignment}
+
+I collected 270,000 historical chess games from [Lichess](https://huggingface.co/datasets/Lichess/standard-chess-games) and independently simulated 1,020,000 heads-up Texas Hold'em matches. I then evaluated the utility of each game as it unfolded, using Stockfish for chess and a poker solver for Hold'em.
+
+![](chess/training-mosaic.svg){.chess-mosaic}
+
+For each of 9,099,885 chess decision points, I found four nearby poker histories with similar utility trends. This lets me create a correspondence between the state of the world in chess and that in poker. I trained a 21-million-parameter cross-attention Transformer to translate decisions between chess and poker.
+
+![](chess/transformer.svg){.chess-transformer}
+
+That means I can play chess and my wife can play poker, and we can play against each other without either of us knowing the rules of the other person’s game.
+
+![](chess/stockfish-poker.svg){.chess-duel}
+
+Try playing both sides. Move a white piece and watch what happens at the poker table. Then play the face-up hand and see how Black responds.
+
+<div id="play" class="crossplay">
+  <a class="crossplay-start" href="chess/play/">Play both sides</a>
+  <small>26.5 MB · Stockfish Lite and an 8-bit version of the transformer run in your browser.</small>
+</div>
+<script src="chess/embed.js" defer></script>
