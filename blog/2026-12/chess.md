@@ -27,7 +27,7 @@ That means I can play chess and my wife can play poker, and we can play against 
 Try playing both sides. Move a white piece and watch what happens at the poker table. Then play the face-up hand and see how Black responds.
 
 <div id="play" class="demo">
-  <a class="start" href="chess/play/?v=2">Play both sides</a>
+  <a class="start" href="chess/play/?v=3">Play both sides</a>
   <small>26.4 MB · Stockfish Lite and an 8-bit version of the transformer run in your browser.</small>
 </div>
 <script src="chess/embed.js?v=2" defer></script>
