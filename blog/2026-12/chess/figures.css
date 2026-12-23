@@ -129,38 +129,22 @@
   padding: 0;
 }
 
-.crossplay {
-  --width: min(84rem, 100vw - 1.5rem);
+.demo {
+  --width: min(78rem, 100vw - 1.5rem);
   width: var(--width);
-  margin: 1.75rem 0 1rem calc((100% - var(--width)) / 2);
+  margin: 1.5em 0 0 calc((100% - var(--width)) / 2);
   text-align: center;
-  font: 500 .95rem/1.5 system-ui, sans-serif;
-  hyphens: none;
 }
-.crossplay .crossplay-start {
-  display: inline-block;
-  padding: .8rem 1.6rem;
-  border-radius: .55rem;
-  background: #145942;
-  color: #fff;
-  text-decoration: none;
-  font-weight: 650;
-}
-.crossplay .crossplay-start:hover { background: #0b4531; }
-.crossplay a:focus-visible { outline: 3px solid #c4590a; outline-offset: 3px; }
-.crossplay small {
+.demo small {
   display: block;
-  margin: .75rem auto;
-  color: #52605a;
+  margin: .5em auto;
+  color: #555;
   text-wrap: balance;
 }
-.crossplay iframe {
+.demo iframe {
   display: block;
   width: 100%;
-  min-height: clamp(43rem, 94svh, 55rem);
-  margin: 0 auto 1rem;
+  margin: 0 auto;
   border: 0;
-  border-radius: .75rem;
-  background: #f7f6ef;
   scroll-margin-top: .5rem;
 }

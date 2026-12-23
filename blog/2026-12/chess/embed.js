@@ -6,23 +6,31 @@ start.addEventListener('click', event => {
   event.preventDefault();
 
   const game = document.createElement('iframe');
-  game.title = 'Crossplay — play chess and poker';
+  game.title = 'Play both sides';
+  game.height = '640';
   game.src = start.href;
   game.addEventListener('load', () => {
     const body = game.contentDocument?.body;
     if (!body) return;
     // Size to the content so touch users can scroll the article normally.
+    let first = true;
     new ResizeObserver(([entry]) => {
+      // The loading message is much shorter than the board. Keep the space
+      // reserved until both sides are ready to play.
+      if (!body.querySelector('.games, [role="alert"]')) return;
       game.height = String(Math.ceil(entry.contentRect.height));
+      if (!first) return;
+      first = false;
+      requestAnimationFrame(() => {
+        const rect = game.getBoundingClientRect();
+        if (rect.top >= 0 && rect.top < innerHeight && rect.bottom > innerHeight) {
+          game.scrollIntoView({ block: 'start' });
+        }
+      });
     }).observe(body);
   });
 
-  const full = document.createElement('a');
-  full.href = start.href;
-  full.textContent = 'Open a new match in a separate tab';
-  full.target = '_blank';
-  full.rel = 'noopener';
-  play.replaceChildren(game, full);
+  play.replaceChildren(game);
   game.focus({ preventScroll: true });
   game.scrollIntoView({ block: 'start' });
 });
