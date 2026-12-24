@@ -57,9 +57,12 @@ Try playing both sides. Move a white piece and watch what happens at the poker t
 
 ## Related reading
 
-- [Who benchmarks the benchmark?](../2026-08/gym.html) — How do we know what an AI experiment actually measures?
-- [Game of Sway](../2026-03/sway.html) — Another playable experiment involving games and intelligence.
-- [Grammar models are back, baby!](../2026-02/grammar.html) — Exploring search, inference, and scoring across different problems.
+- [Who benchmarks the benchmark?](../2026-08/gym.html)
+  How do we know what an AI experiment actually measures?
+- [Game of Sway](../2026-03/sway.html)
+  Another playable experiment involving games and intelligence.
+- [Grammar models are back, baby!](../2026-02/grammar.html)
+  Exploring search, inference, and scoring across different problems.
 
 <footer class="article-footer">
   <nav aria-label="More posts, profiles, and contact">

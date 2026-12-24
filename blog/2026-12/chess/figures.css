@@ -90,24 +90,17 @@
 .poker-hands div {
   display: flex;
   align-items: center;
-  gap: .6em;
-  padding: 0 .7em;
+  justify-content: space-between;
+  gap: .5em;
+  padding: 0 .9em;
+  font-size: .95em;
 }
-.poker-hands div::before {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: #b3b5a5;
-  order: 1;
-}
-.poker-hands span { color: #13634e; order: 2; }
+.poker-hands span { color: #13634e; }
 /* The flop is dealt between the ninth and tenth decisions. */
 .poker-hands div:last-child span {
   position: absolute;
   left: 90%;
   transform: translateX(-50%);
-  background: var(--paper);
-  padding-inline: .5em;
 }
 .poker-strip::after {
   content: "";
@@ -177,7 +170,11 @@
   text-wrap: pretty;
 }
 #related-reading + ul li + li { margin-top: .8em; }
-#related-reading + ul a { text-underline-offset: .18em; }
+#related-reading + ul a {
+  display: block;
+  width: fit-content;
+  text-underline-offset: .18em;
+}
 .article-footer {
   margin-top: 2em;
   padding-top: 1em;
