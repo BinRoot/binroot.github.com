@@ -35,7 +35,9 @@ I used these pairs to train a 21-million-parameter cross-attention Transformer t
 
 That means I can play chess and my wife can play poker, and we can play against each other without either of us knowing the rules of the other person's game.
 
-Could I make Stockfish better at poker simply by letting it think harder about chess?
+Now suppose we sit two copies of Stockfish down at a poker table. Both use the same trained Transformer, but one looks further ahead on the chessboard.
+
+Does thinking harder about chess make Stockfish better at poker?
 
 ![](chess/stockfish-poker.svg){.chess-duel}
 
