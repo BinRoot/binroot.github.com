@@ -25,9 +25,11 @@ I collected 270,000 historical chess games from [Lichess](https://huggingface.co
 
 ![](chess/training-mosaic.svg){.chess-mosaic}
 
-For each of 9,099,885 chess moves, I found four poker decisions with similar utility curves leading up to them. This gave me a correspondence between the state of the world in chess and that in poker.
+I looked for stretches of play where the blue and orange lines rose and fell in much the same way. Then I paired the chess move and the poker action at the end of each stretch.
 
-I then trained a 21-million-parameter cross-attention Transformer on these correspondences to translate decisions between chess and poker.
+This gave me over 36 million possible correspondences between the state of the chessboard and the state of the poker table.
+
+I used these pairs to train a 21-million-parameter cross-attention Transformer to translate decisions between chess and poker.
 
 ![](chess/transformer.svg){.chess-transformer}
 

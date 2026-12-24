@@ -1641,12 +1641,13 @@ poker.</p>
     <img src="chess/training-mosaic.svg" width="3300" height="1800" loading="lazy" alt="108 chessboards and 408 poker hands, each representing 2,500 training games.">
   </picture>
 </figure>
-<p>For each of 9,099,885 chess moves, I found four poker decisions with
-similar utility curves leading up to them. This gave me a correspondence
-between the state of the world in chess and that in poker.</p>
-<p>I then trained a 21-million-parameter cross-attention Transformer on
-these correspondences to translate decisions between chess and
-poker.</p>
+<p>I looked for stretches of play where the blue and orange lines rose
+and fell in much the same way. Then I paired the chess move and the
+poker action at the end of each stretch.</p>
+<p>This gave me over 36 million possible correspondences between the
+state of the chessboard and the state of the poker table.</p>
+<p>I used these pairs to train a 21-million-parameter cross-attention
+Transformer to translate decisions between chess and poker.</p>
 <figure class="chess-figure chess-transformer">
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="456pt" height="807pt" viewBox="0.00 0.00 456.00 807.00" role="img" aria-label="Each encoder returns a sequence ending in a summary token. The chess summary token predicts poker targets for utility and action features, plus the likelihood of a decisive chess ending. The poker summary token attends to all chess tokens in two successive layers. These predictions help rank six possible poker actions. The selected action is Bet 45.">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 796.53)">
