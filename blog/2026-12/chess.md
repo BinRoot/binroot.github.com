@@ -1,7 +1,10 @@
 ---
-title: ""
+title: Can a chess engine play poker?
 author: Nishant Shukla
 date: 2026-12-26
+date-meta: 2026-12-26T12:00:00Z
+lang: en
+description-meta: I trained a transformer to translate between chess and poker. Then I let two copies of Stockfish play 40,000 poker matches.
 ---
 
 If you've ever asked a computer to analyze a chess match, then this utility time series might be familiar to you.

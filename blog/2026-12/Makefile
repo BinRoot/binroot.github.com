@@ -2,7 +2,7 @@
 all: chess.html rsi.html
 
 chess.html: chess.md Makefile chess/figures.lua chess/figures.css chess/embed.js $(wildcard chess/*.svg)
-	pandoc chess.md -o chess.html --standalone -M lang=en -M pagetitle="Chess and poker" -M document-css=true \
+	pandoc chess.md -o chess.html --standalone -M document-css=true \
 		--css=chess/figures.css?v=2 --lua-filter=chess/figures.lua
 
 rsi.html: rsi.md rsi.css rsi.lua rsi.template.html Makefile
