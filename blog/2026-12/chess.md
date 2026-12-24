@@ -19,7 +19,7 @@ Likewise, a poker engine can also compute the utility of the table over time. An
 
 ![](chess-poker.webp){.chess-alignment}
 
-I collected 270,000 historical chess games from [Lichess](https://huggingface.co/datasets/Lichess/standard-chess-games) and independently simulated 1,020,000 heads-up Texas Hold'em matches. I then evaluated the utility of each game as it unfolded, using Stockfish for chess and a poker solver for Hold'em.
+I collected 270,000 historical chess games from [Lichess](https://huggingface.co/datasets/Lichess/standard-chess-games) and independently simulated 1,020,000 heads-up Texas Hold'em matches. I then evaluated the utility of each game as it unfolded, using [Stockfish](https://stockfishchess.org/) for chess and an evaluator derived from [GTOpen](https://github.com/MatthewPDingle/GTOpen) for poker.
 
 ![](chess/training-mosaic.svg){.chess-mosaic}
 

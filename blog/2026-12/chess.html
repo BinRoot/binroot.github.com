@@ -1624,8 +1624,11 @@ match that basically follow the same trends in utility over time.</p>
 <p>I collected 270,000 historical chess games from <a
 href="https://huggingface.co/datasets/Lichess/standard-chess-games">Lichess</a>
 and independently simulated 1,020,000 heads-up Texas Hold’em matches. I
-then evaluated the utility of each game as it unfolded, using Stockfish
-for chess and a poker solver for Hold’em.</p>
+then evaluated the utility of each game as it unfolded, using <a
+href="https://stockfishchess.org/">Stockfish</a> for chess and an
+evaluator derived from <a
+href="https://github.com/MatthewPDingle/GTOpen">GTOpen</a> for
+poker.</p>
 <figure class="chess-figure chess-mosaic">
   <picture>
     <source media="(max-width: 540px)" srcset="chess/training-mosaic-mobile.svg" width="1800" height="3300">
