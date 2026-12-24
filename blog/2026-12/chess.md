@@ -41,6 +41,8 @@ Does thinking harder about chess make Stockfish better at poker?
 
 ![](chess/stockfish-poker.svg){.chess-duel}
 
+The deeper search won more often at poker, which makes me wonder how much of what makes Stockfish intelligent is specific to chess.
+
 Try playing both sides. Move a white piece and watch what happens at the poker table. Then play the face-up hand and see how Black responds.
 
 <div id="play" class="demo">
