@@ -25,6 +25,8 @@ For each of 9,099,885 chess decision points, I found four nearby poker histories
 
 That means I can play chess and my wife can play poker, and we can play against each other without either of us knowing the rules of the other person’s game.
 
+Could I make Stockfish better at poker simply by letting it think harder about chess?
+
 ![](chess/stockfish-poker.svg){.chess-duel}
 
 Try playing both sides. Move a white piece and watch what happens at the poker table. Then play the face-up hand and see how Black responds.
