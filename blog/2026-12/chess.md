@@ -11,7 +11,7 @@ og_image: https://shukla.io/blog/2026-12/chess/training-mosaic.png
 og_image_alt: A mosaic of chessboards and cards represents 270,000 chess games and 1,020,000 simulated poker matches.
 ---
 
-One of my favorite things about computer chess analysis is seeing exactly when everything went wrong.
+One of my favorite things about computer chess analysis is discovering that my brilliant comeback was actually just my opponent making a mistake.
 
 ![](chess-grid-commentary.webp){.chess-grid}
 
