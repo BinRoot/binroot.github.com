@@ -1,7 +1,7 @@
 ---
 title: Can a chess engine play poker?
 pagetitle: Can a chess engine play poker? A Stockfish experiment
-author: Nishant Shukla
+author: "[Nishant Shukla](https://shukla.io/){rel=author}"
 date: 2026-12-26
 date-meta: 2026-12-26T12:00:00Z
 lang: en
@@ -9,6 +9,10 @@ description-meta: Can deeper chess search help Stockfish win at poker? I trained
 canonical_url: https://shukla.io/blog/2026-12/chess.html
 og_image: https://shukla.io/blog/2026-12/chess/training-mosaic.png
 og_image_alt: A mosaic of chessboards and cards represents 270,000 chess games and 1,020,000 simulated poker matches.
+include-before: |
+  <nav class="article-navigation" aria-label="Site navigation">
+    <a href="../../">shukla.io</a> <span aria-hidden="true">/</span> <a href="../">Blog</a>
+  </nav>
 ---
 
 One of my favorite things about computer chess analysis is discovering that my brilliant comeback was actually just my opponent making a mistake.
@@ -50,3 +54,19 @@ Try playing both sides. Move a white piece and watch what happens at the poker t
   <small>26.4 MB · Stockfish Lite and an 8-bit version of the transformer run in your browser.</small>
 </div>
 <script src="chess/embed.js?v=2" defer></script>
+
+## Related reading
+
+- [Who benchmarks the benchmark?](../2026-08/gym.html) — How do we know what an AI experiment actually measures?
+- [Game of Sway](../2026-03/sway.html) — Another playable experiment involving games and intelligence.
+- [Grammar models are back, baby!](../2026-02/grammar.html) — Exploring search, inference, and scoring across different problems.
+
+<footer class="article-footer">
+  <nav aria-label="More posts, profiles, and contact">
+    <a href="../">All posts</a>
+    <a href="https://github.com/binroot">GitHub</a>
+    <a href="https://www.linkedin.com/in/shuklanx/">LinkedIn</a>
+    <a href="mailto:nishant@shukla.io">Email</a>
+    <a href="../rss.xml">RSS</a>
+  </nav>
+</footer>
