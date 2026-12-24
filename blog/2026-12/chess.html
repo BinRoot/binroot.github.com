@@ -1625,9 +1625,6 @@ that one unit represents a typical swing in that game.</p>
 <p>See where both lines shoot up? Black retreats a bishop and White
 gains the advantage. At the poker table, Player A makes a straight and
 wins the 1,576-chip pot.</p>
-<p>I lined up these two games by matching the shapes of the curves. In
-both, a player falls behind, takes the lead in a single turn, and holds
-it for several more.</p>
 <p>I collected 270,000 historical chess games from <a
 href="https://huggingface.co/datasets/Lichess/standard-chess-games">Lichess</a>
 and independently simulated 1,020,000 heads-up Texas Hold’em matches. To
@@ -1643,16 +1640,12 @@ poker.</p>
     <img src="chess/training-mosaic.svg" width="3300" height="1800" loading="lazy" alt="108 chessboards and 408 poker hands, each representing 2,500 training games.">
   </picture>
 </figure>
-<p>For each of 9,099,885 moves by White, I looked for four stretches of
-poker where the orange line rose and fell much like the blue one. I
-compared the curves over the last 8, 16, and 32 steps.</p>
-<p>I turned these pairs into fill-in-the-blank exercises for a
-21-million-parameter cross-attention Transformer. I’d show it the recent
-history of both games, including the last chess move, but hide the last
-poker action.</p>
-<p>The model learned to predict what kind of action was missing and how
-it changed the player’s expected share of the chips. I also trained it
-in reverse, hiding the chess move instead.</p>
+<p>For each of 9,099,885 chess moves, I found four poker decisions with
+similar utility curves leading up to them. This gave me a correspondence
+between the state of the world in chess and that in poker.</p>
+<p>I then trained a 21-million-parameter cross-attention Transformer on
+these correspondences to translate decisions between chess and
+poker.</p>
 <figure class="chess-figure chess-transformer">
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="456pt" height="807pt" viewBox="0.00 0.00 456.00 807.00" role="img" aria-label="Each encoder returns a sequence ending in a summary token. The chess summary token predicts poker targets for utility and action features, plus the likelihood of a decisive chess ending. The poker summary token attends to all chess tokens in two successive layers. These predictions help rank six possible poker actions. The selected action is Bet 45.">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 796.53)">
@@ -1879,10 +1872,9 @@ SOFTWARE.
 </svg>
 
 </figure>
-<p>If I move a chess piece, the system uses those predictions to choose
-a legal action at the poker table. If my wife makes a bet, it picks a
-legal chess move in response. We can play against each other without
-either of us knowing the rules of the other person’s game.</p>
+<p>That means I can play chess and my wife can play poker, and we can
+play against each other without either of us knowing the rules of the
+other person’s game.</p>
 <p>Could I make Stockfish better at poker simply by letting it think
 harder about chess?</p>
 <figure class="chess-figure chess-duel">

@@ -21,21 +21,17 @@ You can draw a similar graph for poker. The blue line below tracks changes in Wh
 
 See where both lines shoot up? Black retreats a bishop and White gains the advantage. At the poker table, Player A makes a straight and wins the 1,576-chip pot.
 
-I lined up these two games by matching the shapes of the curves. In both, a player falls behind, takes the lead in a single turn, and holds it for several more.
-
 I collected 270,000 historical chess games from [Lichess](https://huggingface.co/datasets/Lichess/standard-chess-games) and independently simulated 1,020,000 heads-up Texas Hold'em matches. To draw these curves, I estimated how well each player was doing at each step. I call that estimate *utility*. I used [Stockfish](https://stockfishchess.org/) for chess and an evaluator derived from [GTOpen](https://github.com/MatthewPDingle/GTOpen) for poker.
 
 ![](chess/training-mosaic.svg){.chess-mosaic}
 
-For each of 9,099,885 moves by White, I looked for four stretches of poker where the orange line rose and fell much like the blue one. I compared the curves over the last 8, 16, and 32 steps.
+For each of 9,099,885 chess moves, I found four poker decisions with similar utility curves leading up to them. This gave me a correspondence between the state of the world in chess and that in poker.
 
-I turned these pairs into fill-in-the-blank exercises for a 21-million-parameter cross-attention Transformer. I'd show it the recent history of both games, including the last chess move, but hide the last poker action.
-
-The model learned to predict what kind of action was missing and how it changed the player's expected share of the chips. I also trained it in reverse, hiding the chess move instead.
+I then trained a 21-million-parameter cross-attention Transformer on these correspondences to translate decisions between chess and poker.
 
 ![](chess/transformer.svg){.chess-transformer}
 
-If I move a chess piece, the system uses those predictions to choose a legal action at the poker table. If my wife makes a bet, it picks a legal chess move in response. We can play against each other without either of us knowing the rules of the other person's game.
+That means I can play chess and my wife can play poker, and we can play against each other without either of us knowing the rules of the other person's game.
 
 Could I make Stockfish better at poker simply by letting it think harder about chess?
 
