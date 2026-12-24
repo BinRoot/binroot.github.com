@@ -15,19 +15,27 @@ One of my favorite things about computer chess analysis is seeing exactly when e
 
 ![](chess-grid-commentary.webp){.chess-grid}
 
-Likewise, a poker engine can also compute the utility of the table over time. And below, let's take a look at a poker game and a chess match that basically follow the same trends in utility over time.
+You can draw a similar graph for poker. The blue line below tracks changes in White's expected score in chess. The orange line tracks changes in Player A's expected share of the chips. I scaled each line so that one unit represents a typical swing in that game.
 
 ![](chess-poker.webp){.chess-alignment}
 
-I collected 270,000 historical chess games from [Lichess](https://huggingface.co/datasets/Lichess/standard-chess-games) and independently simulated 1,020,000 heads-up Texas Hold'em matches. I then evaluated the utility of each game as it unfolded, using [Stockfish](https://stockfishchess.org/) for chess and an evaluator derived from [GTOpen](https://github.com/MatthewPDingle/GTOpen) for poker.
+See where both lines shoot up? Black retreats a bishop and White gains the advantage. At the poker table, Player A makes a straight and wins the 1,576-chip pot.
+
+I lined up these two games by matching the shapes of the curves. In both, a player falls behind, takes the lead in a single turn, and holds it for several more.
+
+I collected 270,000 historical chess games from [Lichess](https://huggingface.co/datasets/Lichess/standard-chess-games) and independently simulated 1,020,000 heads-up Texas Hold'em matches. To draw these curves, I estimated how well each player was doing at each step. I call that estimate *utility*. I used [Stockfish](https://stockfishchess.org/) for chess and an evaluator derived from [GTOpen](https://github.com/MatthewPDingle/GTOpen) for poker.
 
 ![](chess/training-mosaic.svg){.chess-mosaic}
 
-For each of 9,099,885 chess decision points, I found four nearby poker histories with similar utility trends. This lets me create a correspondence between the state of the world in chess and that in poker. I trained a 21-million-parameter cross-attention Transformer to translate decisions between chess and poker.
+For each of 9,099,885 moves by White, I looked for four stretches of poker where the orange line rose and fell much like the blue one. I compared the curves over the last 8, 16, and 32 steps.
+
+I turned these pairs into fill-in-the-blank exercises for a 21-million-parameter cross-attention Transformer. I'd show it the recent history of both games, including the last chess move, but hide the last poker action.
+
+The model learned to predict what kind of action was missing and how it changed the player's expected share of the chips. I also trained it in reverse, hiding the chess move instead.
 
 ![](chess/transformer.svg){.chess-transformer}
 
-That means I can play chess and my wife can play poker, and we can play against each other without either of us knowing the rules of the other person’s game.
+If I move a chess piece, the system uses those predictions to choose a legal action at the poker table. If my wife makes a bet, it picks a legal chess move in response. We can play against each other without either of us knowing the rules of the other person's game.
 
 Could I make Stockfish better at poker simply by letting it think harder about chess?
 
