@@ -1,13 +1,17 @@
 ---
 title: Can a chess engine play poker?
+pagetitle: Can a chess engine play poker? A Stockfish experiment
 author: Nishant Shukla
 date: 2026-12-26
 date-meta: 2026-12-26T12:00:00Z
 lang: en
-description-meta: I trained a transformer to translate between chess and poker. Then I let two copies of Stockfish play 40,000 poker matches.
+description-meta: Can deeper chess search help Stockfish win at poker? I trained a transformer to translate between games and tested it over 40,000 Texas Hold'em matches.
+canonical_url: https://shukla.io/blog/2026-12/chess.html
+og_image: https://shukla.io/blog/2026-12/chess/training-mosaic.png
+og_image_alt: A mosaic of chessboards and cards represents 270,000 chess games and 1,020,000 simulated poker matches.
 ---
 
-If you've ever asked a computer to analyze a chess match, then this utility time series might be familiar to you.
+One of my favorite things about computer chess analysis is seeing exactly when everything went wrong.
 
 ![](chess-grid-commentary.webp){.chess-grid}
 

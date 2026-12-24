@@ -88,8 +88,8 @@ end
 local function mosaic()
   return [[<figure class="chess-figure chess-mosaic">
   <picture>
-    <source media="(max-width: 540px)" srcset="chess/training-mosaic-mobile.svg">
-    <img src="chess/training-mosaic.svg" alt="108 chessboards and 408 poker hands, each representing 2,500 training games.">
+    <source media="(max-width: 540px)" srcset="chess/training-mosaic-mobile.svg" width="1800" height="3300">
+    <img src="chess/training-mosaic.svg" width="3300" height="1800" loading="lazy" alt="108 chessboards and 408 poker hands, each representing 2,500 training games.">
   </picture>
 </figure>]]
 end
@@ -112,7 +112,7 @@ function Para(block)
   if image.classes:includes("chess-transformer") then return pandoc.RawBlock("html", transformer()) end
   if image.classes:includes("chess-duel") then
     return pandoc.RawBlock("html", [[<figure class="chess-figure chess-duel">
-  <img src="chess/stockfish-poker.svg" width="1440" height="1530" alt="A single chess position replayed at two Stockfish search depths. Across 40,000 poker matches, the depth 10 player won 21,166 and the depth 1 player won 18,834.">
+  <img src="chess/stockfish-poker.svg" width="1440" height="1530" loading="lazy" alt="Stockfish analyzes the same chess position at depths 1 and 10. Across 40,000 poker matches with the same transformer, depth 10 won 21,166 (52.9%) and depth 1 won 18,834 (47.1%).">
 </figure>]])
   end
 end
